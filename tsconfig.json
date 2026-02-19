@@ -1,0 +1,11 @@
+{
+  "compilerOptions": {
+    "target": "ES2017",         // para Promise funcionar
+    "module": "commonjs",       // padrão Node
+    "strict": true,
+    "esModuleInterop": true,    // permite importar 'readline' como fizemos
+    "skipLibCheck": true,
+    "forceConsistentCasingInFileNames": true,
+    "lib": ["ES2017"]           // adiciona suporte a Promise e async/await
+  }
+}
